@@ -1,0 +1,26 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>JOT banner</title>
+<desc>README banner for JOT, the web and markup IDE, showing a pen nib and ink dot beside the project name and tagline</desc>
+
+<rect x="0" y="0" width="1200" height="300" rx="20" fill="#F2E9D8"/>
+<rect x="8" y="8" width="1184" height="284" rx="14" fill="none" stroke="#C9A227" stroke-width="2" opacity="0.4"/>
+
+<!-- icon crest, left -->
+<g transform="translate(20,20) scale(0.8667)">
+  <rect x="0" y="0" width="300" height="300" rx="52" fill="#EAE0CB"/>
+  <path d="M 70 205 C 100 225, 140 225, 165 205 C 185 189, 210 189, 228 205"
+        fill="none" stroke="#1B2A41" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+  <path d="M150 60 L206 150 C206 190, 178 214, 150 226 C122 214, 94 190, 94 150 Z" fill="#1B2A41"/>
+  <line x1="150" y1="96" x2="150" y2="206" stroke="#EAE0CB" stroke-width="4"/>
+  <circle cx="150" cy="150" r="9" fill="#EAE0CB"/>
+  <path d="M150 66 L182 138 C182 168, 166 188, 150 198" fill="none" stroke="#C9A227" stroke-width="3" opacity="0.5"/>
+  <circle cx="214" cy="80" r="15" fill="#C9A227"/>
+</g>
+
+<!-- wordmark and text, right -->
+<text x="330" y="150" font-family="'JetBrains Mono','Courier New',monospace" font-size="88" font-weight="700" fill="#1B2A41">JOT</text>
+<text x="332" y="192" font-family="Arial,Helvetica,sans-serif" font-size="24" letter-spacing="1" fill="#3F4F63">A Web &amp; Markup IDE</text>
+<text x="332" y="222" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="0.5" fill="#7A6A45">HTML &#183; CSS &#183; JS &#183; XML &#183; JSON &#183; Markdown</text>
+
+<text x="332" y="258" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#9A8B66">Part of the Fragillidae IDE Suite 2</text>
+</svg>
