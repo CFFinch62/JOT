@@ -122,7 +122,10 @@ Preview updates are debounced (500ms) to prevent flicker during rapid typing.
 
 ### Changing theme colors
 
-Edit `app/themes.py` to modify `SyntaxColors` for your preferred color scheme.
+Themes are JSON files in `themes/`, picked from the Theme menu or Edit →
+Preferences → Theme — not hardcoded in `app/themes.py` anymore. Drop your
+own `<name>.json` into `~/.config/jot_ide/themes/` to add a custom one;
+any color field you don't specify falls back to the Dark theme's value.
 
 ## Limitations & Known Issues
 

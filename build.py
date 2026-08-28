@@ -72,6 +72,7 @@ def get_args() -> list[str]:
         "--hidden-import", "PyQt6.QtWebEngineWidgets",
         "--add-data", f"images/jot_icon.svg{sep}images",
         "--add-data", f"images/jot_banner.svg{sep}images",
+        "--add-data", f"themes{sep}themes",
         # No --icon: only SVGs are bundled and PyInstaller's --icon wants a
         # .ico (Windows) / .icns (macOS). Generate a platform icon file and
         # add --icon here if a packaged build needs a native app icon.
